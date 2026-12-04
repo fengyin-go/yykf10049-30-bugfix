@@ -253,3 +253,13 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+
+/* 批次依据面板：清点列表与回网同步待办共用 */
+.scope-label { font-size: 12px; color: var(--muted); align-self: center; }
+.batch-panel { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-bottom: 12px; }
+.batch-head { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+.batch-hint { font-size: 12px; color: var(--muted); flex: 1; min-width: 0; }
+.batch-table { margin-bottom: 8px; }
+.batch-foot { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.batch-message { color: #175849; }
+.batch-empty { margin: 0; font-size: 12px; color: var(--muted); }
